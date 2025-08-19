@@ -1,0 +1,87 @@
+name: medipulse
+description: A comprehensive medication reminder and adherence tracking application.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # State management
+  flutter_riverpod: ^2.3.6
+  riverpod_annotation: ^2.1.1
+  # Local storage
+  drift: ^2.10.0
+  sqlite3_flutter_libs: ^0.5.15
+  path_provider: ^2.0.15
+  path: ^1.8.3
+  # Encryption
+  sqlcipher_flutter_libs: ^0.5.0
+  # Notifications
+  flutter_local_notifications: ^14.1.1
+  timezone: ^0.9.2
+  # UI components
+  flutter_svg: ^2.0.7
+  intl: ^0.20.2
+  google_fonts: ^5.1.0
+  fl_chart: ^0.63.0
+  # Utilities
+  uuid: ^3.0.7
+  equatable: ^2.0.5
+  rxdart: ^0.27.7
+  flutter_dotenv: ^5.1.0
+  logger: ^1.4.0
+  # Network
+  dio: ^5.3.2
+  json_annotation: ^4.8.1
+  # PDF/CSV export
+  pdf: ^3.10.4
+  csv: ^5.0.2
+  share_plus: ^7.0.2
+  # Accessibility
+  flutter_tts: ^3.7.0
+  # Permissions
+  permission_handler: ^10.4.3
+  # Timezone
+  flutter_timezone: ^1.0.7
+  # Recurrence rules
+  rrule: ^0.2.13
+  # Navigation
+  go_router: ^10.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  # Code generation
+  build_runner: ^2.4.6
+  drift_dev: ^2.10.0
+  riverpod_generator: ^2.2.3
+  json_serializable: ^6.7.1
+  # Testing
+  mocktail: ^0.3.0
+  # Linting
+  flutter_lints: ^2.0.2
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+    - .env
+
+flutter_intl:
+  enabled: true
+  class_name: AppLocalizations
+  main_locale: en
+  arb_dir: lib/presentation/l10n
+  output_dir: lib/presentation/l10n/generated
